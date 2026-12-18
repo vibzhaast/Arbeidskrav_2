@@ -9,7 +9,7 @@ papersize: a4
 # English with oxford english dictionary spelling
 # Don't know if oxendict makes any difference
 lang: en-oxendict
-format:
+format: pdf
   revealjs:
     # note; this is html with javascript and has has last name html
         theme: serif
@@ -51,8 +51,7 @@ eval: true
   1.  **Data:** handled responsibly
   2.  **Visuals:** fair scale, axes, proportions
   3.  **Uncertainty:** not more certain than the evidence
-- **Definition:** honours it´s commitments, promises no more than the
-  evidence supports
+- **Definition:** honours it´s commitments, promises no more than the evidence supports
 - Trust is sicial: a **chain of trust**
 
 ## Three ways to break a promise
@@ -66,18 +65,15 @@ eval: true
 ## Bad taste
 
 ::: incremantal
-![](images/Skjermbilde%202026-10-11%20140351-01.png){fig-align="center"
-width="20cm"}
+![](images/Skjermbilde%202026-10-11%20140351-01.png){fig-align="center" width="20cm"}
 :::
 
 ## Bad perception
 
 ::: incremantal
-![](images/Skjermbilde%202026-10-11%20190527.png){fig-align="center"
-width="17cm"}
+![](images/Skjermbilde%202026-10-11%20190527.png){fig-align="center" width="17cm"}
 
-![](images/Skjermbilde%202026-10-11%20191924.png){fig-align="center"
-width="17cm"}
+![](images/Skjermbilde%202026-10-11%20191924.png){fig-align="center" width="17cm"}
 :::
 
 ## Bad data {.center}
@@ -102,15 +98,12 @@ width="17cm"}
 
 ## Conclusions: the chain of trust
 
-When you make a chart, you become a link in that chain. **Three
-questions to ask:**
+When you make a chart, you become a link in that chain. **Three questions to ask:**
 
 - 1: **Is my data good?** - verify that the data support the claim
-- 2: **Is my picture fair?** - avoid misleading design and truncated
-  axes
+- 2: **Is my picture fair?** - avoid misleading design and truncated axes
 - 3: **Do I show how sure I am** - show uncertainty and variability
 
-Always share your code and data so others can check. **A trustworthy
-visualization doesn't promise more than the data can support.**
+Always share your code and data so others can check. **A trustworthy visualization doesn't promise more than the data can support.**
 
 ## References
